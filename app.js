@@ -1800,6 +1800,8 @@ reason: `+s.msg;try{et()&&H.shareText&&H.shareText({text:t})}catch{}};function O
    play/stop, prev/next, live indicator and a progress line. The streams are live,
    so the right hand time says «مباشر» instead of a total the app cannot know. */
 var RECI={img:{
+  "r_basit":"img/reciters/basit.webp",
+  "r_basit_m":"img/reciters/basit.webp",
   "r_husary":"img/reciters/husary.webp",
   "r_husary_m":"img/reciters/husary.webp",
   "mp3q_radio_mahmoud_khalil_alhussary_warsh":"img/reciters/husary.webp",
