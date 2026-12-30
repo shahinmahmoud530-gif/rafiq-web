@@ -1,0 +1,27 @@
+
+<!doctype html><html dir="rtl"><head><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+html,body{margin:0;background:#fff}
+#pvwrap{position:fixed;inset:0;overflow:hidden}
+#pvwrap canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
+#pvbar{position:absolute;top:6px;left:8px;right:8px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+#pvbar span{background:rgba(255,255,255,.82);border:1px solid #E8D8B2;border-radius:999px;padding:3px 10px;font-size:12px;color:#5F6B5E}
+#pvbar button{border:1px solid #E8D8B2;background:#FBF4E2;border-radius:8px;padding:6px 10px}
+</style></head><body>
+<div id="pvwrap"><canvas id="pvc"></canvas>
+<div id="pvbar"><button>✕</button><span>1 / 604</span><button>☾</button></div></div>
+<script>
+const img=new Image();
+img.onload=()=>{
+ const w=img.naturalWidth,h=img.naturalHeight;let top=h,bottom=0,left=w,right=0;
+ const off=document.createElement('canvas');off.width=w;off.height=h;const o=off.getContext('2d');o.drawImage(img,0,0);
+ const d=o.getImageData(0,0,w,h).data;const sx=Math.max(1,Math.floor(w/500)),sy=Math.max(1,Math.floor(h/900));
+ for(let y=0;y<h;y+=sy)for(let x=0;x<w;x+=sx){const i=(y*w+x)*4;if(d[i]<246||d[i+1]<246||d[i+2]<246){if(y<top)top=y;if(y>bottom)bottom=y;if(x<left)left=x;if(x>right)right=x;}}
+ const pad=Math.round(w*0.015);top=Math.max(0,top-pad);bottom=Math.min(h-1,bottom+pad);left=Math.max(0,left-pad);right=Math.min(w-1,right+pad);
+ const cw=right-left+1,ch=bottom-top+1;const dpr=Math.min(3,window.devicePixelRatio||1);
+ const vw=innerWidth,vh=innerHeight;const s=Math.min(vw/cw,vh/ch);
+ const cv=document.getElementById('pvc');cv.width=Math.round(cw*s*dpr);cv.height=Math.round(ch*s*dpr);
+ cv.getContext('2d').drawImage(img,left,top,cw,ch,0,0,cv.width,cv.height);
+};
+img.src=(location.hash==='#p3')?'_p3.png':(location.hash==='#p2')?'_p2.png':'_p1.png';
+</script></body></html>

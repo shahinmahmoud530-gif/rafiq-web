@@ -1799,7 +1799,20 @@ reason: `+s.msg;try{et()&&H.shareText&&H.shareText({text:t})}catch{}};function O
 /* v214: the reciter screen. A player, not a radio: photo (or monogram), name,
    play/stop, prev/next, live indicator and a progress line. The streams are live,
    so the right hand time says «مباشر» instead of a total the app cannot know. */
-var RECI={img:{r_husary:"img/reciters/hussary.jpg"},t:null,t0:0};
+var RECI={img:{
+  "r_husary":"img/reciters/husary.webp",
+  "r_husary_m":"img/reciters/husary.webp",
+  "mp3q_radio_mahmoud_khalil_alhussary_warsh":"img/reciters/husary.webp",
+  "r_minshawi":"img/reciters/minshawi.webp",
+  "r_minshawi_m":"img/reciters/minshawi.webp",
+  "r_sudais":"img/reciters/sudais.webp",
+  "r_shuraim":"img/reciters/shuraim.webp",
+  "r_ghamdi":"img/reciters/ghamdi.webp",
+  "r_maher":"img/reciters/maher.webp",
+  "r_ydosari":"img/reciters/ydosari.webp",
+  "mp3q_radio_ali_alhuthaifi":"img/reciters/huthaifi.webp",
+  "mp3q_radio_mustafa_ismail":"img/reciters/ismail.webp"
+},t:null,t0:0};
 
 function recList(){return (Xt&&Xt.radio_stations||[]).filter(function(s){return (s.sec||"official")==="reciters"})}
 function recFind(id){var l=recList();for(var i=0;i<l.length;i++)if(l[i].id===id)return l[i];return null}
