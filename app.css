@@ -509,3 +509,12 @@ body.recf #recfs{display:flex}
 #recfs .rec-foot{display:flex;gap:10px;margin-top:9px}
 #recfs .rec-f2{flex:1;border:1px solid #E2DED1;background:#F7F5EF;color:#1A2B4D;border-radius:14px;
   padding:10px 8px;font-size:12.5px;font-weight:700}
+
+/* library shelf: a cover for every book, two to a row */
+.bkshelf{display:grid;grid-template-columns:1fr 1fr;gap:14px 12px;margin:6px var(--sp-1) var(--sp-3)}
+.bkcard{background:transparent}
+.bkcover{width:100%;aspect-ratio:600/780;object-fit:cover;border-radius:12px;display:block;
+  box-shadow:0 8px 18px rgba(16,26,48,.22);background:#16233F}
+.bkt{font-size:13px;font-weight:700;line-height:1.45;margin-top:8px;color:var(--t)}
+.bka{font-size:10.5px;color:var(--m);margin-top:2px;line-height:1.4}
+.bkcard.off .bkcover{opacity:.45}

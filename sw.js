@@ -1,6 +1,6 @@
 /* RAFIQ web — offline shell. Versioned cache: bump V when the build changes. */
-const V = 'rafiq-v213-1';
-const SHELL = ['./','index.html','app.css','app.js?v=213','manifest.json','icon-192.png','icon-512.png','apple-touch-icon.png','img/icons/rafiq-logo.svg','data/quran.json','data/extra.json'];
+const V = 'rafiq-v214-1';
+const SHELL = ['./','index.html','app.css','app.js?v=214','manifest.json','icon-192.png','icon-512.png','apple-touch-icon.png','img/icons/rafiq-logo.svg','data/quran.json','data/extra.json'];
 self.addEventListener('install', e => {
   e.waitUntil((async () => {
     const c = await caches.open(V);
