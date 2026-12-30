@@ -1,0 +1,290 @@
+{
+ "note": "قائمة كتب مكتبة رفيق: متون كلاسيكية في الملك العام بنسخة رقمية على ويكي مصدر برخصة حرة موثّقة. كل عنصر تحقّقتُ من وجوده وحجمه عبر واجهة ويكي مصدر البرمجية. الكتاب الستة: البخاري ومسلم وأبو داود والترمذي متوفرة كاملة؛ النسائي على ويكي مصدر 15 كتابًا فقط من نحو 51 (ناقص)، وابن ماجه صفحاته تحويلات لا نصوص، فاستُبعدا. كل الكتب الثمانية في القائمة صارت تُقرأ داخل التطبيق من نصوص ويكي مصدر المنزّلة، دون فتح أي رابط خارجي.",
+ "items": [
+  {
+   "id": "bk1",
+   "title": "الأربعون النووية",
+   "author": "يحيى بن شرف النووي (ت 676 هـ)",
+   "licence": "public domain (المتن)",
+   "sizeMb": 0.16,
+   "format": "نص كامل داخل التطبيق (JSON)",
+   "notes": "42 حديثًا في أصول الدين. المتن في الملك العام. النسخة الرقمية من ويكي مصدر تحت رخصة حرة، فيلزم ذكر المصدر والترخيص عند إعادة النشر. الصفحة كاملة في صفحة واحدة، 163٬440 بايت.",
+   "chapters": "42 حديثًا في صفحة واحدة",
+   "big": false,
+   "file": "books/nawawi40.json",
+   "counts": {
+    "hadith": 42,
+    "chapters": 42
+   },
+   "readable": true,
+   "stat": "42 حديثًا",
+   "group": "hadith"
+  },
+  {
+   "id": "bk2",
+   "title": "رياض الصالحين",
+   "author": "يحيى بن شرف النووي (ت 676 هـ)",
+   "licence": "public domain (المتن)",
+   "sizeMb": 1.21,
+   "format": "نص كامل مقسّم فصولاً داخل التطبيق (JSON)",
+   "notes": "المتن في الملك العام. النسخة من ويكي مصدر مقسّمة إلى 388 صفحة فرعية، مجموعها 1٬473٬331 بايت (1٫41 ميجا)، فكل صفحة صغيرة جدًا ويمكن تنزيلها فصولًا.",
+   "chapters": "373 بابًا/فصلًا، 1884 نصًا",
+   "big": false,
+   "file": "books/bk2.json",
+   "readable": true,
+   "counts": {
+    "chapters": 373,
+    "paragraphs": 2257,
+    "hadith": 1884
+   },
+   "stat": "373 بابًا",
+   "group": "hadith"
+  },
+  {
+   "id": "bk3",
+   "title": "صحيح البخاري",
+   "author": "محمد بن إسماعيل البخاري (ت 256 هـ)",
+   "licence": "public domain (المتن)",
+   "sizeMb": 5.29,
+   "format": "نص كامل مقسّم فصولاً داخل التطبيق (JSON)",
+   "notes": "المتن في الملك العام. المجموع 5٬366٬815 بايت (5٫12 ميجا) على 79 صفحة، أي نحو 65 كيلوبايت للصفحة. لا يُحزَّم كاملًا في حزمة واحدة، بل يُنزَّل بابًا بابًا.",
+   "chapters": "1893 بابًا/فصلًا، 8207 نصًا",
+   "big": false,
+   "file": "books/bk3.json",
+   "readable": true,
+   "counts": {
+    "chapters": 1893,
+    "paragraphs": 9811,
+    "hadith": 8207
+   },
+   "stat": "1,893 بابًا",
+   "group": "hadith"
+  },
+  {
+   "id": "bk4",
+   "title": "متن العقيدة الطحاوية",
+   "author": "أبو جعفر الطحاوي (ت 321 هـ)",
+   "licence": "public domain (المتن)",
+   "sizeMb": 0.02,
+   "format": "نص كامل مقسّم فصولاً داخل التطبيق (JSON)",
+   "notes": "متن في العقيدة على مذهب أهل السنة. 23٬437 بايت. المتن في الملك العام، والنسخة الرقمية من ويكي مصدر برخصة حرة.",
+   "chapters": "32 بابًا/فصلًا",
+   "big": false,
+   "file": "books/bk4.json",
+   "readable": true,
+   "counts": {
+    "chapters": 32,
+    "paragraphs": 32,
+    "hadith": 0
+   },
+   "stat": "32 فصلًا",
+   "group": "hadith"
+  },
+  {
+   "id": "bk5",
+   "title": "نخبة الفكر في مصطلح أهل الأثر",
+   "author": "ابن حجر العسقلاني (ت 852 هـ)",
+   "licence": "public domain (المتن)",
+   "sizeMb": 0.02,
+   "format": "نص كامل مقسّم فصولاً داخل التطبيق (JSON)",
+   "notes": "متن في مصطلح الحديث. 22٬481 بايت. المتن في الملك العام، والنسخة الرقمية من ويكي مصدر برخصة حرة.",
+   "chapters": "16 بابًا/فصلًا",
+   "big": false,
+   "file": "books/bk5.json",
+   "readable": true,
+   "counts": {
+    "chapters": 16,
+    "paragraphs": 16,
+    "hadith": 0
+   },
+   "stat": "16 فصلًا",
+   "group": "hadith"
+  },
+  {
+   "id": "bk6",
+   "title": "صحيح مسلم",
+   "author": "مسلم بن الحجاج النيسابوري (ت 261 هـ)",
+   "licence": "public domain (المتن)",
+   "sizeMb": 4.11,
+   "format": "نص كامل مقسّم فصولاً داخل التطبيق (JSON)",
+   "notes": "المتن في الملك العام. النسخة من ويكي مصدر مقسّمة إلى 107 صفحات فرعية مجموعها 4٬225٬738 بايت (4٫03 ميجا). تحقّقتُ من وجود الصفحة وعدد الصفحات والحجم عبر واجهة ويكي مصدر البرمجية.",
+   "chapters": "1248 بابًا/فصلًا، 7107 نصًا",
+   "big": false,
+   "file": "books/bk6.json",
+   "readable": true,
+   "counts": {
+    "chapters": 1248,
+    "paragraphs": 7175,
+    "hadith": 7107
+   },
+   "stat": "1,248 بابًا",
+   "group": "hadith"
+  },
+  {
+   "id": "bk7",
+   "title": "سنن أبي داود",
+   "author": "أبو داود السجستاني (ت 275 هـ)",
+   "licence": "public domain (المتن)",
+   "sizeMb": 2.98,
+   "format": "نص كامل مقسّم فصولاً داخل التطبيق (JSON)",
+   "notes": "المتن في الملك العام. النسخة من ويكي مصدر مقسّمة إلى 51 صفحة فرعية مجموعها 3٬175٬266 بايت (3٫03 ميجا). تحقّقتُ من الوجود والحجم عبر الواجهة البرمجية.",
+   "chapters": "1886 بابًا/فصلًا، 5278 نصًا",
+   "big": false,
+   "file": "books/bk7.json",
+   "readable": true,
+   "counts": {
+    "chapters": 1886,
+    "paragraphs": 5283,
+    "hadith": 5278
+   },
+   "stat": "1,886 بابًا",
+   "group": "hadith"
+  },
+  {
+   "id": "bk8",
+   "title": "سنن الترمذي",
+   "author": "محمد بن عيسى الترمذي (ت 279 هـ)",
+   "licence": "public domain (المتن)",
+   "sizeMb": 3.12,
+   "format": "نص كامل مقسّم فصولاً داخل التطبيق (JSON)",
+   "notes": "المتن في الملك العام. النسخة من ويكي مصدر مقسّمة إلى صفحات فرعية كثيرة؛ أوّل 100 صفحة وحدها 1٬585٬023 بايت (1٫58 ميجا) وفيها المزيد، فالحجم الكلي يحتاج قياسًا كاملًا وقت البناء.",
+   "chapters": "1107 بابًا/فصلًا، 3851 نصًا",
+   "big": false,
+   "file": "books/bk8.json",
+   "readable": true,
+   "counts": {
+    "chapters": 1107,
+    "paragraphs": 4079,
+    "hadith": 3851
+   },
+   "stat": "1,107 أبواب",
+   "group": "hadith"
+  },
+  {
+   "id": "hx-abudawud",
+   "title": "سنن أبي داود",
+   "author": "أبو داود السجستاني (ت 275 هـ)",
+   "licence": "Unlicense (hadith-api)",
+   "sizeMb": 7.3,
+   "format": "يُنزَّل مرة واحدة عند أول فتح",
+   "notes": "النص من مستودع hadith-api كما هو. الدرجات المعروضة منقولة من المصدر ولا يضيف التطبيق حكمًا.",
+   "remote": "ara-abudawud.json",
+   "base": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/",
+   "adapter": "hadithapi",
+   "sourceLabel": "المصدر: مستودع hadith-api (fawazahmed0)",
+   "readable": true,
+   "stat": "",
+   "group": "hadith"
+  },
+  {
+   "id": "hx-tirmidhi",
+   "title": "جامع الترمذي",
+   "author": "الترمذي (ت 279 هـ)",
+   "licence": "Unlicense (hadith-api)",
+   "sizeMb": 7.1,
+   "format": "يُنزَّل مرة واحدة عند أول فتح",
+   "notes": "النص من مستودع hadith-api كما هو. الدرجات المعروضة منقولة من المصدر ولا يضيف التطبيق حكمًا.",
+   "remote": "ara-tirmidhi.json",
+   "base": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/",
+   "adapter": "hadithapi",
+   "sourceLabel": "المصدر: مستودع hadith-api (fawazahmed0)",
+   "readable": true,
+   "stat": "",
+   "group": "hadith"
+  },
+  {
+   "id": "hx-nasai",
+   "title": "سنن النسائي",
+   "author": "النسائي (ت 303 هـ)",
+   "licence": "Unlicense (hadith-api)",
+   "sizeMb": 7.2,
+   "format": "يُنزَّل مرة واحدة عند أول فتح",
+   "notes": "النص من مستودع hadith-api كما هو. الدرجات المعروضة منقولة من المصدر ولا يضيف التطبيق حكمًا.",
+   "remote": "ara-nasai.json",
+   "base": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/",
+   "adapter": "hadithapi",
+   "sourceLabel": "المصدر: مستودع hadith-api (fawazahmed0)",
+   "readable": true,
+   "stat": "",
+   "group": "hadith"
+  },
+  {
+   "id": "hx-ibnmajah",
+   "title": "سنن ابن ماجه",
+   "author": "ابن ماجه (ت 273 هـ)",
+   "licence": "Unlicense (hadith-api)",
+   "sizeMb": 5.6,
+   "format": "يُنزَّل مرة واحدة عند أول فتح",
+   "notes": "النص من مستودع hadith-api كما هو. الدرجات المعروضة منقولة من المصدر ولا يضيف التطبيق حكمًا.",
+   "remote": "ara-ibnmajah.json",
+   "base": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/",
+   "adapter": "hadithapi",
+   "sourceLabel": "المصدر: مستودع hadith-api (fawazahmed0)",
+   "readable": true,
+   "stat": "",
+   "group": "hadith"
+  },
+  {
+   "id": "hx-malik",
+   "title": "موطأ الإمام مالك",
+   "author": "الإمام مالك (ت 179 هـ)",
+   "licence": "Unlicense (hadith-api)",
+   "sizeMb": 2.2,
+   "format": "يُنزَّل مرة واحدة عند أول فتح",
+   "notes": "النص من مستودع hadith-api كما هو. الدرجات المعروضة منقولة من المصدر ولا يضيف التطبيق حكمًا.",
+   "remote": "ara-malik.json",
+   "base": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/",
+   "adapter": "hadithapi",
+   "sourceLabel": "المصدر: مستودع hadith-api (fawazahmed0)",
+   "readable": true,
+   "stat": "",
+   "group": "hadith"
+  },
+  {
+   "id": "hx-qudsi",
+   "title": "الأحاديث القدسية (الأربعون)",
+   "author": "",
+   "licence": "Unlicense (hadith-api)",
+   "sizeMb": 0.06,
+   "format": "يُنزَّل مرة واحدة عند أول فتح",
+   "notes": "النص من مستودع hadith-api كما هو. الدرجات المعروضة منقولة من المصدر ولا يضيف التطبيق حكمًا.",
+   "remote": "ara-qudsi.json",
+   "base": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/",
+   "adapter": "hadithapi",
+   "sourceLabel": "المصدر: مستودع hadith-api (fawazahmed0)",
+   "readable": true,
+   "stat": "",
+   "group": "hadith"
+  },
+  {
+   "id": "hx-dehlawi",
+   "title": "الأربعون الدهلوية",
+   "author": "عبد الحق الدهلوي",
+   "licence": "Unlicense (hadith-api)",
+   "sizeMb": 0.01,
+   "format": "يُنزَّل مرة واحدة عند أول فتح",
+   "notes": "النص من مستودع hadith-api كما هو. الدرجات المعروضة منقولة من المصدر ولا يضيف التطبيق حكمًا.",
+   "remote": "ara-dehlawi.json",
+   "base": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/",
+   "adapter": "hadithapi",
+   "sourceLabel": "المصدر: مستودع hadith-api (fawazahmed0)",
+   "readable": true,
+   "stat": "",
+   "group": "hadith"
+  }
+ ],
+ "unavailable": [
+  {
+   "id": "un1",
+   "title": "سنن النسائي",
+   "reason": "النسخة على ويكي مصدر 15 صفحة/كتابًا فقط بمجموع 378 كيلو، بينما السنن نحو 51 كتابًا، فالنسخة ناقصة ولا تصلح للنشر.",
+   "unavailable": true
+  },
+  {
+   "id": "un2",
+   "title": "سنن ابن ماجه",
+   "reason": "191 صفحة لكن مجموعها 12 كيلو فقط، وفحص الصفحات أظهر أنها تحويلات (redirect) لا نصوص.",
+   "unavailable": true
+  }
+ ]
+}

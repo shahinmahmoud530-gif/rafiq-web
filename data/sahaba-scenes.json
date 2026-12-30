@@ -1,0 +1,830 @@
+{
+ "khadija": [
+  {
+   "at": 0,
+   "f": "khadija-1"
+  },
+  {
+   "at": 37.9,
+   "f": "khadija-2"
+  },
+  {
+   "at": 84.01,
+   "f": "khadija-3"
+  },
+  {
+   "at": 122.16,
+   "f": "khadija-4"
+  }
+ ],
+ "abubakr": [
+  {
+   "at": 0,
+   "f": "abubakr-1"
+  },
+  {
+   "at": 25.95,
+   "f": "abubakr-2"
+  },
+  {
+   "at": 55.01,
+   "f": "abubakr-3"
+  },
+  {
+   "at": 83.35,
+   "f": "abubakr-4"
+  }
+ ],
+ "umar": [
+  {
+   "at": 0,
+   "f": "umar-1"
+  },
+  {
+   "at": 24.82,
+   "f": "umar-2"
+  },
+  {
+   "at": 46.95,
+   "f": "umar-3"
+  },
+  {
+   "at": 66.6,
+   "f": "umar-4"
+  }
+ ],
+ "bilal": [
+  {
+   "at": 0,
+   "f": "bilal-1"
+  },
+  {
+   "at": 38.8,
+   "f": "bilal-2"
+  },
+  {
+   "at": 61.42,
+   "f": "bilal-3"
+  },
+  {
+   "at": 100.45,
+   "f": "bilal-4"
+  }
+ ],
+ "sumayya": [
+  {
+   "at": 0,
+   "f": "sumayya-1"
+  },
+  {
+   "at": 15.58,
+   "f": "sumayya-2"
+  },
+  {
+   "at": 32.56,
+   "f": "sumayya-3"
+  },
+  {
+   "at": 51.3,
+   "f": "sumayya-4"
+  }
+ ],
+ "aisha": [
+  {
+   "at": 0,
+   "f": "aisha-1"
+  },
+  {
+   "at": 37.86,
+   "f": "aisha-2"
+  },
+  {
+   "at": 62.88,
+   "f": "aisha-3"
+  },
+  {
+   "at": 105.64,
+   "f": "aisha-4"
+  }
+ ],
+ "fatima": [
+  {
+   "at": 0,
+   "f": "fatima-1"
+  },
+  {
+   "at": 26.38,
+   "f": "fatima-2"
+  },
+  {
+   "at": 45.02,
+   "f": "fatima-3"
+  },
+  {
+   "at": 75.39,
+   "f": "fatima-4"
+  }
+ ],
+ "asma": [
+  {
+   "at": 0,
+   "f": "asma-1"
+  },
+  {
+   "at": 24.83,
+   "f": "asma-2"
+  },
+  {
+   "at": 40.32,
+   "f": "asma-3"
+  },
+  {
+   "at": 60.17,
+   "f": "asma-4"
+  }
+ ],
+ "ibnmasud": [
+  {
+   "at": 0,
+   "f": "ibnmasud-1"
+  },
+  {
+   "at": 27.35,
+   "f": "ibnmasud-2"
+  },
+  {
+   "at": 45.89,
+   "f": "ibnmasud-3"
+  },
+  {
+   "at": 63.07,
+   "f": "ibnmasud-4"
+  }
+ ],
+ "zaydthabit": [
+  {
+   "at": 0,
+   "f": "zaydthabit-1"
+  },
+  {
+   "at": 27.24,
+   "f": "zaydthabit-2"
+  },
+  {
+   "at": 49.51,
+   "f": "zaydthabit-3"
+  },
+  {
+   "at": 66.04,
+   "f": "zaydthabit-4"
+  }
+ ],
+ "uthman": [
+  {
+   "at": 0,
+   "f": "uthman-1"
+  },
+  {
+   "at": 32.1,
+   "f": "uthman-2"
+  },
+  {
+   "at": 62.5,
+   "f": "uthman-3"
+  }
+ ],
+ "ali": [
+  {
+   "at": 0,
+   "f": "ali-1"
+  },
+  {
+   "at": 33.4,
+   "f": "ali-2"
+  },
+  {
+   "at": 66.2,
+   "f": "ali-3"
+  }
+ ],
+ "abuhurayra": [
+  {
+   "at": 0,
+   "f": "abuhurayra-1"
+  },
+  {
+   "at": 30.6,
+   "f": "abuhurayra-2"
+  },
+  {
+   "at": 60.9,
+   "f": "abuhurayra-3"
+  }
+ ],
+ "anas": [
+  {
+   "at": 0,
+   "f": "anas-1"
+  },
+  {
+   "at": 22.9,
+   "f": "anas-2"
+  },
+  {
+   "at": 45.7,
+   "f": "anas-3"
+  }
+ ],
+ "ibnumar": [
+  {
+   "at": 0,
+   "f": "ibnumar-1"
+  },
+  {
+   "at": 20.6,
+   "f": "ibnumar-2"
+  },
+  {
+   "at": 41.3,
+   "f": "ibnumar-3"
+  }
+ ],
+ "ibnabbas": [
+  {
+   "at": 0,
+   "f": "ibnabbas-1"
+  },
+  {
+   "at": 22.5,
+   "f": "ibnabbas-2"
+  },
+  {
+   "at": 45.0,
+   "f": "ibnabbas-3"
+  },
+  {
+   "at": 67.5,
+   "f": "ibnabbas-4"
+  }
+ ],
+ "abuayyub": [
+  {
+   "at": 0,
+   "f": "abuayyub-1"
+  },
+  {
+   "at": 20.7,
+   "f": "abuayyub-2"
+  },
+  {
+   "at": 41.4,
+   "f": "abuayyub-3"
+  },
+  {
+   "at": 62.1,
+   "f": "abuayyub-4"
+  }
+ ],
+ "saadmuadh": [
+  {
+   "at": 0,
+   "f": "saadmuadh-1"
+  },
+  {
+   "at": 20.9,
+   "f": "saadmuadh-2"
+  },
+  {
+   "at": 41.8,
+   "f": "saadmuadh-3"
+  }
+ ],
+ "ummsalama": [
+  {
+   "at": 0,
+   "f": "ummsalama-1"
+  },
+  {
+   "at": 17.3,
+   "f": "ummsalama-2"
+  },
+  {
+   "at": 34.5,
+   "f": "ummsalama-3"
+  }
+ ],
+ "musab": [
+  {
+   "at": 0,
+   "f": "musab-1"
+  },
+  {
+   "at": 33.5,
+   "f": "musab-2"
+  },
+  {
+   "at": 67.0,
+   "f": "musab-3"
+  },
+  {
+   "at": 100.5,
+   "f": "musab-4"
+  }
+ ],
+ "ubayy": [
+  {
+   "at": 0.0,
+   "f": "ubayy-1"
+  },
+  {
+   "at": 21.3,
+   "f": "ubayy-2"
+  },
+  {
+   "at": 42.6,
+   "f": "ubayy-3"
+  },
+  {
+   "at": 63.9,
+   "f": "ubayy-4"
+  }
+ ],
+ "ummsulaym": [
+  {
+   "at": 0.0,
+   "f": "ummsulaym-1"
+  },
+  {
+   "at": 26.0,
+   "f": "ummsulaym-2"
+  },
+  {
+   "at": 52.0,
+   "f": "ummsulaym-3"
+  }
+ ],
+ "kab": [
+  {
+   "at": 0.0,
+   "f": "kab-1"
+  },
+  {
+   "at": 39.8,
+   "f": "kab-2"
+  },
+  {
+   "at": 79.5,
+   "f": "kab-3"
+  },
+  {
+   "at": 119.3,
+   "f": "kab-4"
+  }
+ ],
+ "salman": [
+  {
+   "at": 0.0,
+   "f": "salman-1"
+  },
+  {
+   "at": 25.2,
+   "f": "salman-2"
+  },
+  {
+   "at": 50.5,
+   "f": "salman-3"
+  },
+  {
+   "at": 75.7,
+   "f": "salman-4"
+  }
+ ],
+ "abudharr": [
+  {
+   "at": 0.0,
+   "f": "abudharr-1"
+  },
+  {
+   "at": 32.4,
+   "f": "abudharr-2"
+  },
+  {
+   "at": 64.9,
+   "f": "abudharr-3"
+  }
+ ],
+ "muadh": [
+  {
+   "at": 0.0,
+   "f": "muadh-1"
+  },
+  {
+   "at": 27.3,
+   "f": "muadh-2"
+  },
+  {
+   "at": 54.6,
+   "f": "muadh-3"
+  }
+ ],
+ "abdulrahman": [
+  {
+   "at": 0.0,
+   "f": "abdulrahman-1"
+  },
+  {
+   "at": 28.0,
+   "f": "abdulrahman-2"
+  },
+  {
+   "at": 56.0,
+   "f": "abdulrahman-3"
+  }
+ ],
+ "hamza": [
+  {
+   "at": 0.0,
+   "f": "hamza-1"
+  },
+  {
+   "at": 19.5,
+   "f": "hamza-2"
+  },
+  {
+   "at": 39.1,
+   "f": "hamza-3"
+  },
+  {
+   "at": 58.6,
+   "f": "hamza-4"
+  }
+ ],
+ "jafar": [
+  {
+   "at": 0.0,
+   "f": "jafar-1"
+  },
+  {
+   "at": 20.9,
+   "f": "jafar-2"
+  },
+  {
+   "at": 41.8,
+   "f": "jafar-3"
+  },
+  {
+   "at": 62.8,
+   "f": "jafar-4"
+  }
+ ],
+ "zayd": [
+  {
+   "at": 0.0,
+   "f": "zayd-1"
+  },
+  {
+   "at": 30.9,
+   "f": "zayd-2"
+  },
+  {
+   "at": 61.8,
+   "f": "zayd-3"
+  }
+ ],
+ "khalid": [
+  {
+   "at": 0.0,
+   "f": "khalid-1"
+  },
+  {
+   "at": 20.4,
+   "f": "khalid-2"
+  },
+  {
+   "at": 40.8,
+   "f": "khalid-3"
+  },
+  {
+   "at": 61.1,
+   "f": "khalid-4"
+  }
+ ],
+ "nusayba": [
+  {
+   "at": 0.0,
+   "f": "nusayba-1"
+  },
+  {
+   "at": 18.0,
+   "f": "nusayba-2"
+  },
+  {
+   "at": 35.9,
+   "f": "nusayba-3"
+  },
+  {
+   "at": 53.9,
+   "f": "nusayba-4"
+  }
+ ],
+ "ammar": [
+  {
+   "at": 0.0,
+   "f": "ammar-1"
+  },
+  {
+   "at": 18.1,
+   "f": "ammar-2"
+  },
+  {
+   "at": 36.1,
+   "f": "ammar-3"
+  },
+  {
+   "at": 54.2,
+   "f": "ammar-4"
+  }
+ ],
+ "zubayr": [
+  {
+   "at": 0.0,
+   "f": "zubayr-1"
+  },
+  {
+   "at": 25.3,
+   "f": "zubayr-2"
+  },
+  {
+   "at": 50.7,
+   "f": "zubayr-3"
+  }
+ ],
+ "saadabiwaqqas": [
+  {
+   "at": 0.0,
+   "f": "saadabiwaqqas-1"
+  },
+  {
+   "at": 19.7,
+   "f": "saadabiwaqqas-2"
+  },
+  {
+   "at": 39.3,
+   "f": "saadabiwaqqas-3"
+  },
+  {
+   "at": 59.0,
+   "f": "saadabiwaqqas-4"
+  }
+ ],
+ "abuubaydah": [
+  {
+   "at": 0.0,
+   "f": "abuubaydah-1"
+  },
+  {
+   "at": 19.1,
+   "f": "abuubaydah-2"
+  },
+  {
+   "at": 38.2,
+   "f": "abuubaydah-3"
+  },
+  {
+   "at": 57.3,
+   "f": "abuubaydah-4"
+  }
+ ],
+ "talha": [
+  {
+   "at": 0.0,
+   "f": "talha-1"
+  },
+  {
+   "at": 16.8,
+   "f": "talha-2"
+  },
+  {
+   "at": 33.6,
+   "f": "talha-3"
+  },
+  {
+   "at": 50.4,
+   "f": "talha-4"
+  }
+ ],
+ "hudhayfa": [
+  {
+   "at": 0.0,
+   "f": "hudhayfa-1"
+  },
+  {
+   "at": 21.4,
+   "f": "hudhayfa-2"
+  },
+  {
+   "at": 42.8,
+   "f": "hudhayfa-3"
+  },
+  {
+   "at": 64.2,
+   "f": "hudhayfa-4"
+  }
+ ],
+ "ibnrawaha": [
+  {
+   "at": 0.0,
+   "f": "ibnrawaha-1"
+  },
+  {
+   "at": 17.6,
+   "f": "ibnrawaha-2"
+  },
+  {
+   "at": 35.2,
+   "f": "ibnrawaha-3"
+  },
+  {
+   "at": 52.8,
+   "f": "ibnrawaha-4"
+  }
+ ],
+ "khubayb": [
+  {
+   "at": 0.0,
+   "f": "khubayb-1"
+  },
+  {
+   "at": 15.9,
+   "f": "khubayb-2"
+  },
+  {
+   "at": 31.9,
+   "f": "khubayb-3"
+  },
+  {
+   "at": 47.8,
+   "f": "khubayb-4"
+  }
+ ],
+ "hassan": [
+  {
+   "at": 0.0,
+   "f": "hassan-1"
+  },
+  {
+   "at": 18.4,
+   "f": "hassan-2"
+  },
+  {
+   "at": 36.9,
+   "f": "hassan-3"
+  },
+  {
+   "at": 55.3,
+   "f": "hassan-4"
+  }
+ ],
+ "abumusa": [
+  {
+   "at": 0.0,
+   "f": "abumusa-1"
+  },
+  {
+   "at": 22.1,
+   "f": "abumusa-2"
+  },
+  {
+   "at": 44.1,
+   "f": "abumusa-3"
+  }
+ ],
+ "usamah": [
+  {
+   "at": 0.0,
+   "f": "usamah-1"
+  },
+  {
+   "at": 26.1,
+   "f": "usamah-2"
+  },
+  {
+   "at": 52.3,
+   "f": "usamah-3"
+  }
+ ],
+ "abumahdhura": [
+  {
+   "at": 0.0,
+   "f": "abumahdhura-1"
+  },
+  {
+   "at": 24.0,
+   "f": "abumahdhura-2"
+  },
+  {
+   "at": 48.0,
+   "f": "abumahdhura-3"
+  }
+ ],
+ "ibnummaktum": [
+  {
+   "at": 0.0,
+   "f": "ibnummaktum-1"
+  },
+  {
+   "at": 26.3,
+   "f": "ibnummaktum-2"
+  },
+  {
+   "at": 52.6,
+   "f": "ibnummaktum-3"
+  }
+ ],
+ "julaybib": [
+  {
+   "at": 0.0,
+   "f": "julaybib-1"
+  },
+  {
+   "at": 30.1,
+   "f": "julaybib-2"
+  },
+  {
+   "at": 60.2,
+   "f": "julaybib-3"
+  },
+  {
+   "at": 90.3,
+   "f": "julaybib-4"
+  }
+ ],
+ "hanzala": [
+  {
+   "at": 0.0,
+   "f": "hanzala-1"
+  },
+  {
+   "at": 22.3,
+   "f": "hanzala-2"
+  },
+  {
+   "at": 44.7,
+   "f": "hanzala-3"
+  }
+ ],
+ "suraqa": [
+  {
+   "at": 0.0,
+   "f": "suraqa-1"
+  },
+  {
+   "at": 20.2,
+   "f": "suraqa-2"
+  },
+  {
+   "at": 40.4,
+   "f": "suraqa-3"
+  },
+  {
+   "at": 60.6,
+   "f": "suraqa-4"
+  }
+ ],
+ "adiy": [
+  {
+   "at": 0.0,
+   "f": "adiy-1"
+  },
+  {
+   "at": 19.2,
+   "f": "adiy-2"
+  },
+  {
+   "at": 38.4,
+   "f": "adiy-3"
+  },
+  {
+   "at": 57.6,
+   "f": "adiy-4"
+  }
+ ],
+ "tufayl": [
+  {
+   "at": 0.0,
+   "f": "tufayl-1"
+  },
+  {
+   "at": 17.8,
+   "f": "tufayl-2"
+  },
+  {
+   "at": 35.6,
+   "f": "tufayl-3"
+  },
+  {
+   "at": 53.4,
+   "f": "tufayl-4"
+  }
+ ]
+}

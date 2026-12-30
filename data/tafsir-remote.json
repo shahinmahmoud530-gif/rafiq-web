@@ -1,0 +1,205 @@
+{
+ "base": "https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@main/tafsir/",
+ "sourceLabel": "المصدر: مستودع tafsir_api، وبياناته من مكتبة القرآن العالمية QUL (قرآن.كوم / ترتيل). النص كما في المصدر دون تعديل.",
+ "licence": "الترخيص: كود المستودع MIT، أما ترخيص هذه النسخة الرقمية لكل تفسير فلم يُتحقق منه بعد، فلا تُعاد نشره.",
+ "items": [
+  {
+   "slug": "ar-tafsir-ibn-kathir",
+   "ar": "تفسير القرآن العظيم — ابن كثير",
+   "author": "الحافظ ابن كثير (ت 774 هـ)",
+   "group": "tafsir"
+  },
+  {
+   "slug": "ar-tafsir-al-tabari",
+   "ar": "جامع البيان — الطبري",
+   "author": "ابن جرير الطبري (ت 310 هـ)",
+   "group": "tafsir"
+  },
+  {
+   "slug": "ar-tafseer-al-qurtubi",
+   "ar": "الجامع لأحكام القرآن — القرطبي",
+   "author": "القرطبي (ت 671 هـ)",
+   "group": "tafsir"
+  },
+  {
+   "slug": "ar-tafsir-al-baghawi",
+   "ar": "معالم التنزيل — البغوي",
+   "author": "البغوي (ت 516 هـ)",
+   "group": "tafsir"
+  },
+  {
+   "slug": "ar-tafsir-as-saadi",
+   "ar": "تيسير الكريم الرحمن — السعدي",
+   "author": "عبد الرحمن السعدي (ت 1376 هـ)",
+   "group": "tafsir"
+  },
+  {
+   "slug": "ar-tafsir-muyassar",
+   "ar": "التفسير الميسر",
+   "author": "مجمع الملك فهد لطباعة المصحف الشريف",
+   "group": "tafsir"
+  },
+  {
+   "slug": "ar-tafsir-al-jalalayn",
+   "ar": "تفسير الجلالين",
+   "author": "جلال الدين المحلي (ت 864 هـ) وجلال الدين السيوطي (ت 911 هـ)",
+   "group": "tafsir"
+  },
+  {
+   "slug": "ar-tafsir-al-mukhtasar",
+   "ar": "المختصر في تفسير القرآن الكريم",
+   "author": "مركز تفسير للدراسات القرآنية",
+   "group": "tafsir"
+  },
+  {
+   "slug": "ar-tafsir-al-wasit",
+   "ar": "التفسير الوسيط",
+   "author": "",
+   "group": "tafsir"
+  },
+  {
+   "slug": "al-muharrar-al-wajiz-ibn-atiyyah",
+   "ar": "المحرر الوجيز — ابن عطية",
+   "author": "ابن عطية (ت 542 هـ)",
+   "group": "tafsir"
+  },
+  {
+   "slug": "tafsir-al-razi",
+   "ar": "مفاتيح الغيب — الرازي",
+   "author": "فخر الدين الرازي (ت 606 هـ)",
+   "group": "tafsir"
+  },
+  {
+   "slug": "fath-al-qadir-al-shawkani",
+   "ar": "فتح القدير — الشوكاني",
+   "author": "الشوكاني (ت 1250 هـ)",
+   "group": "tafsir"
+  },
+  {
+   "slug": "tafsir-al-nasafi",
+   "ar": "مدارك التنزيل — النسفي",
+   "author": "النسفي (ت 710 هـ)",
+   "group": "tafsir"
+  },
+  {
+   "slug": "tafsir-al-baydawi",
+   "ar": "أنوار التنزيل — البيضاوي",
+   "author": "البيضاوي (ت 685 هـ)",
+   "group": "tafsir"
+  },
+  {
+   "slug": "al-kashshaf-al-zamakhshari",
+   "ar": "الكشاف — الزمخشري",
+   "author": "الزمخشري (ت 538 هـ)",
+   "group": "tafsir"
+  },
+  {
+   "slug": "tafsir-al-alusi",
+   "ar": "روح المعاني — الألوسي",
+   "author": "الألوسي (ت 1270 هـ)",
+   "group": "tafsir"
+  },
+  {
+   "slug": "adwa-al-bayan",
+   "ar": "أضواء البيان — الشنقيطي",
+   "author": "محمد الأمين الشنقيطي (ت 1393 هـ)",
+   "group": "tafsir"
+  },
+  {
+   "slug": "ar-tafseer-tahrir-al-tanwir",
+   "ar": "التحرير والتنوير — ابن عاشور",
+   "author": "محمد الطاهر ابن عاشور (ت 1393 هـ)",
+   "group": "tafsir"
+  },
+  {
+   "slug": "nazam-al-durar-al-biqa-i",
+   "ar": "نظم الدرر — البقاعي",
+   "author": "البقاعي (ت 885 هـ)",
+   "group": "tafsir"
+  },
+  {
+   "slug": "tafsir-al-mawardi",
+   "ar": "النكت والعيون — الماوردي",
+   "author": "الماوردي (ت 450 هـ)",
+   "group": "tafsir"
+  },
+  {
+   "slug": "tafsir-al-sam-ani",
+   "ar": "تفسير السمعاني",
+   "author": "السمعاني (ت 489 هـ)",
+   "group": "tafsir"
+  },
+  {
+   "slug": "tafsir-ibn-al-jawzi",
+   "ar": "زاد المسير — ابن الجوزي",
+   "author": "ابن الجوزي (ت 597 هـ)",
+   "group": "tafsir"
+  },
+  {
+   "slug": "tafsir-ibn-abi-hatim",
+   "ar": "تفسير ابن أبي حاتم",
+   "author": "ابن أبي حاتم الرازي (ت 327 هـ)",
+   "group": "tafsir"
+  },
+  {
+   "slug": "tafsir-abi-al-su-ood",
+   "ar": "إرشاد العقل السليم — أبو السعود",
+   "author": "أبو السعود العمادي (ت 982 هـ)",
+   "group": "tafsir"
+  },
+  {
+   "slug": "al-wajiz-wahidi",
+   "ar": "الوجيز — الواحدي",
+   "author": "الواحدي (ت 468 هـ)",
+   "group": "tafsir"
+  },
+  {
+   "slug": "tafsir-ibn-juzay",
+   "ar": "التسهيل لعلوم التنزيل — ابن جزي",
+   "author": "ابن جزي (ت 741 هـ)",
+   "group": "tafsir"
+  },
+  {
+   "slug": "tafsir-ibn-uthaymeen",
+   "ar": "تفسير ابن عثيمين",
+   "author": "محمد بن صالح العثيمين (ت 1421 هـ)",
+   "group": "tafsir"
+  },
+  {
+   "slug": "mahasin-al-ta-wil-al-qasimi",
+   "ar": "محاسن التأويل — القاسمي",
+   "author": "جمال الدين القاسمي (ت 1332 هـ)",
+   "group": "tafsir"
+  },
+  {
+   "slug": "al-durr-al-manthur",
+   "ar": "الدر المنثور — السيوطي",
+   "author": "جلال الدين السيوطي (ت 911 هـ)",
+   "group": "tafsir"
+  },
+  {
+   "slug": "al-bahr-al-muhit",
+   "ar": "البحر المحيط — أبو حيان",
+   "author": "أبو حيان الأندلسي (ت 745 هـ)",
+   "group": "tafsir"
+  },
+  {
+   "slug": "al-dur-al-masun-lil-samin-al-halabi",
+   "ar": "الدر المصون — السمين الحلبي",
+   "author": "السمين الحلبي (ت 756 هـ)",
+   "group": "tafsir"
+  },
+  {
+   "slug": "i-rab-al-quran-li-al-darwish",
+   "ar": "إعراب القرآن وبيانه — الدرويش",
+   "author": "محيي الدين الدرويش",
+   "group": "tafsir"
+  },
+  {
+   "slug": "tafsir-al-samarqandi",
+   "ar": "بحر العلوم — السمرقندي",
+   "author": "السمرقندي",
+   "group": "tafsir"
+  }
+ ]
+}
