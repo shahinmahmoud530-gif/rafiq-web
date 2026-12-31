@@ -4,6 +4,32 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#182847">
 <meta http-equiv="Cache-Control" content="no-store">
-<title>رفيق | RAFIQ</title><link rel="stylesheet" href="app.css"><script>(function(){try{var V=221;fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){if(d&&d.v&&String(d.v)!==String(V)&&!location.search){location.replace(location.pathname+'?v='+d.v+location.hash)}}).catch(function(){})}catch(e){}})();</script></head>
-<body><div id="app"></div><nav id="tabs"></nav><script src="app.js?v=221"></script><div id="recfs"></div>
+<title>رفيق | RAFIQ</title><link rel="stylesheet" href="app.css"><script>(function(){try{var V=222;fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){if(d&&d.v&&String(d.v)!==String(V)&&!location.search){location.replace(location.pathname+'?v='+d.v+location.hash)}}).catch(function(){})}catch(e){}})();</script></head>
+<body><div id="app"></div><nav id="tabs"></nav><script src="app.js?v=222"></script><div id="recfs"></div>
+
+<script>
+(function(){
+  var LOCAL=222, URL='https://shahinmahmoud530-gif.github.io/rafiq-web/version.json',
+      DL='https://github.com/shahinmahmoud530-gif/rafiq-web/releases/latest';
+  function show(v){
+    if(document.getElementById('updbar'))return;
+    var d=document.createElement('div'); d.id='updbar';
+    d.style.cssText='position:fixed;inset-inline:8px;bottom:64px;z-index:9999;background:#16233F;color:#F9F8F4;border-radius:14px;padding:10px 12px;display:flex;gap:10px;align-items:center;box-shadow:0 8px 24px rgba(0,0,0,.28);font-family:inherit';
+    d.innerHTML='<span style="flex:1;font-size:12.5px;line-height:1.7">في نسخة أحدث من رفيق ('+v+'). نزّلها عشان الإصلاحات توصلك.</span>'+
+      '<button id="updgo" style="border:0;background:#D2AD69;color:#16233F;font-weight:700;border-radius:10px;padding:8px 12px;font-size:12.5px">تنزيل</button>'+
+      '<button id="updx" style="border:0;background:transparent;color:#F9F8F4;font-size:16px;padding:4px 6px">✕</button>';
+    document.body.appendChild(d);
+    document.getElementById('updgo').onclick=function(){try{window.open(DL,'_blank')}catch(e){location.href=DL}};
+    document.getElementById('updx').onclick=function(){d.remove()};
+  }
+  function check(){
+    try{
+      fetch(URL+'?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){
+        var v=parseInt(d&&d.v,10); if(v&&v>LOCAL)show(v);
+      }).catch(function(){});
+    }catch(e){}
+  }
+  if(document.readyState==='complete')setTimeout(check,2500); else window.addEventListener('load',function(){setTimeout(check,2500)});
+})();
+</script>
 </body></html>

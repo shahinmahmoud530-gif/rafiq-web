@@ -892,13 +892,16 @@ let i={qsearch:()=>qSr(),quranall:()=>a9(),deed:_n,features:u8,places:P1,dalil:p
    <div class="row" style="gap:8px;margin-top:10px;align-items:center;flex-wrap:wrap">
      <span class="muted" style="font-size:11.5px">${e("السرعة","Speed")}</span>
      <select id="ds_me" onchange="window.__dspd(this.value)" style="width:auto;padding:4px 8px;font-size:12px">${[.75,1,1.25,1.5,1.75,2].map(a=>`<option value="${a}" ${_.get("dspeed",1)===a?"selected":""}>${L(a)}x</option>`).join("")}</select>
+     <span class="muted" id="mepos" style="font-size:11.5px"></span>
+     <button class="alt sm" id="meprev" onclick="window.__meStep(-1)" style="font-size:12px">‹ ${e("السابق","Previous")}</button>
+     <button class="alt sm" id="menext" onclick="window.__meStep(1)" style="font-size:12px">${e("التالي","Next")} ›</button>
      <button class="alt sm" id="meall" onclick="window.__meAll()" style="font-size:12px">▶ ${e("تشغيل الكل","Play all")}</button>
    </div>
 </div>
   ${i.map((o,l)=>{let c=i8(t,l),d=Math.min(o.n,r[c]||0);return`<div class="card dua"><div class="ar">${o.t}</div>
    <div class="row" style="margin-top:10px;align-items:center;gap:var(--sp-2)"><span class="muted" style="font-size:11px">${e("العدد","Count")}: ${L(o.n)}</span>
     <span style="display:flex;gap:6px;align-items:center">${o.al?`<button class="alt sm dplay" data-url="${o.al}" onclick="window.__meplay('${o.al}','')">▶</button>`:""}<span class="cnt pill ${d>=o.n?"done":""}" data-id="${c}" data-t="${o.n}" data-n="${d}" onclick="window.__mecnt(this)">${d>=o.n?"✓":Vt(d,o.n)}</span></span></div>
-   </div>`}).join("")}`,m6()}window.__mecnt=s=>{let t=/^me-e-/.test(String(s.dataset.id))?"evening":"morning",e=+s.dataset.t||1,n=+s.dataset.n;n=n>=e?0:n+1,s.dataset.n=n;let i=_.get("dcnt",{}),a=$t();i[a]=i[a]||{},i[a][s.dataset.id]=n,_.set("dcnt",i);let r=_.get("cfg",{}).vibrate!==!1&&navigator.vibrate;n>=e?(s.classList.add("done"),s.textContent="✓",r&&navigator.vibrate([80,50,80])):(s.classList.remove("done"),s.textContent=Vt(n,e),r&&navigator.vibrate(15));let o=[...document.querySelectorAll('.cnt[data-id^="me-"]')],l=o.filter(u=>+u.dataset.n>=+u.dataset.t).length,c=o.length?Math.round(l/o.length*100):0,d=A("#mebar"),h=A("#mepct");d&&(d.style.width=c+"%"),h&&(h.textContent="⁦"+L(l)+"/"+L(o.length)+" · "+L(c)+"%⁩"),o.length&&l===o.length&&(Dr($t(),t,!0),De($==="ar"?"أتممت أذكار هذه الفترة، تقبل الله منك":"Adhkar complete. May Allah accept it."),r&&navigator.vibrate([120,60,120,60,200]))};var jx={"OD-067":"audio/adhkar/OD-067.ogg","OD-070":"audio/adhkar/OD-070.ogg","OD-073":"audio/adhkar/OD-073.ogg","OD-075":"audio/adhkar/OD-075.ogg","OD-077-1":"audio/adhkar/OD-077-1.ogg","OD-079":"audio/adhkar/OD-079.ogg","OD-081-1":"audio/adhkar/OD-081-1.ogg","OD-082":"audio/adhkar/OD-082.ogg","OD-083":"audio/adhkar/OD-083.ogg","OD-084":"audio/adhkar/OD-084.ogg","OD-086":"audio/adhkar/OD-086.ogg","OD-088":"audio/adhkar/OD-088.ogg","OD-089-1":"audio/adhkar/OD-089-1.ogg","OD-091":"audio/adhkar/OD-091.ogg","OD-096":"audio/adhkar/OD-096.ogg","OD-097":"audio/adhkar/OD-097.ogg","OD-098":"audio/adhkar/OD-098.ogg","OD-076":"audio/duas/OD-076.mp3","OD-078-1":"audio/duas/OD-078-1.mp3","OD-080-1":"audio/duas/OD-080-1.mp3","OD-085":"audio/duas/OD-085.mp3","OD-087":"audio/duas/OD-087.mp3","OD-090-1":"audio/duas/OD-090-1.mp3","OD-092":"audio/duas/OD-092.mp3","OD-093":"audio/duas/OD-093.mp3","OD-094":"audio/duas/OD-094.mp3","OD-095":"audio/duas/OD-095.mp3","OD-099":"audio/duas/OD-099.mp3","OD-100":"audio/duas/OD-100.mp3","OD-101":"audio/duas/OD-101.mp3","OD-102":"audio/duas/OD-102.mp3","OD-103":"audio/duas/OD-103.mp3","OD-104":"audio/duas/OD-104.mp3","OD-105":"audio/duas/OD-105.mp3","OD-106":"audio/duas/OD-106.mp3","OD-107":"audio/duas/OD-107.mp3","OD-108":"audio/duas/OD-108.mp3","OD-109":"audio/duas/OD-109.mp3","OD-111":"audio/duas/OD-111.mp3"},R1=s=>{let t=String(s||"").split("/").pop().replace(/\.mp3$/,"");return jx[t]||""};function zx(s){let t=(Le&&Le.chapters||[]).find(i=>i.n===s.c)||{},e=/\((\d+) of (\d+)\)/.exec(s.t||""),n=e?" ("+L(e[1])+" من "+L(e[2])+")":"";return $==="ar"?(t.ar||t.t||s.t||"")+n:s.t||t.t||""}var a8=s=>String(s||"").replace(/\u06DD[\u0660-\u0669\u06F0-\u06F9]*/g,t=>`<span class="vmk">${t}</span>`);function e6(s,t=!0){let n=_.get("favs",[]).includes(s.id),i=$==="ar"?`${D("source")}: حصن المسلم · أوبن دعاء${s.a?" · تلاوة محمد جمعة":""}`:`${D("source")}: Hisn al-Muslim · OpenDua${s.a?" · recitation by Muhammad Jumah":""}`;return`<div class="card dua hxc" data-id="${s.id}"><div class="hd-t">${zx(s)}</div>
+   </div>`}).join("")}`,m6()}window.__mecnt=s=>{let t=/^me-e-/.test(String(s.dataset.id))?"evening":"morning",e=+s.dataset.t||1,n=+s.dataset.n;n=n>=e?0:n+1,s.dataset.n=n;let i=_.get("dcnt",{}),a=$t();i[a]=i[a]||{},i[a][s.dataset.id]=n,_.set("dcnt",i);let r=_.get("cfg",{}).vibrate!==!1&&navigator.vibrate;n>=e?(s.classList.add("done"),s.textContent="✓",r&&navigator.vibrate([80,50,80])):(s.classList.remove("done"),s.textContent=Vt(n,e),r&&navigator.vibrate(15));let o=[...document.querySelectorAll('.cnt[data-id^="me-"]')],l=o.filter(u=>+u.dataset.n>=+u.dataset.t).length,c=o.length?Math.round(l/o.length*100):0,d=A("#mebar"),h=A("#mepct");d&&(d.style.width=c+"%"),h&&(h.textContent="⁦"+L(l)+"/"+L(o.length)+" · "+L(c)+"%⁩"),o.length&&l===o.length&&(Dr($t(),t,!0),De($==="ar"?"أتممت أذكار هذه الفترة، تقبل الله منك":"Adhkar complete. May Allah accept it."),r&&navigator.vibrate([120,60,120,60,200]))};var jx={"OD-067":"audio/adhkar/OD-067.mp3","OD-070":"audio/adhkar/OD-070.mp3","OD-073":"audio/adhkar/OD-073.mp3","OD-075":"audio/adhkar/OD-075.mp3","OD-077-1":"audio/adhkar/OD-077-1.mp3","OD-079":"audio/adhkar/OD-079.mp3","OD-081-1":"audio/adhkar/OD-081-1.mp3","OD-082":"audio/adhkar/OD-082.mp3","OD-083":"audio/adhkar/OD-083.mp3","OD-084":"audio/adhkar/OD-084.mp3","OD-086":"audio/adhkar/OD-086.mp3","OD-088":"audio/adhkar/OD-088.mp3","OD-089-1":"audio/adhkar/OD-089-1.mp3","OD-091":"audio/adhkar/OD-091.mp3","OD-096":"audio/adhkar/OD-096.mp3","OD-097":"audio/adhkar/OD-097.mp3","OD-098":"audio/adhkar/OD-098.mp3","OD-076":"audio/duas/OD-076.mp3","OD-078-1":"audio/duas/OD-078-1.mp3","OD-080-1":"audio/duas/OD-080-1.mp3","OD-085":"audio/duas/OD-085.mp3","OD-087":"audio/duas/OD-087.mp3","OD-090-1":"audio/duas/OD-090-1.mp3","OD-092":"audio/duas/OD-092.mp3","OD-093":"audio/duas/OD-093.mp3","OD-094":"audio/duas/OD-094.mp3","OD-095":"audio/duas/OD-095.mp3","OD-099":"audio/duas/OD-099.mp3","OD-100":"audio/duas/OD-100.mp3","OD-101":"audio/duas/OD-101.mp3","OD-102":"audio/duas/OD-102.mp3","OD-103":"audio/duas/OD-103.mp3","OD-104":"audio/duas/OD-104.mp3","OD-105":"audio/duas/OD-105.mp3","OD-106":"audio/duas/OD-106.mp3","OD-107":"audio/duas/OD-107.mp3","OD-108":"audio/duas/OD-108.mp3","OD-109":"audio/duas/OD-109.mp3","OD-111":"audio/duas/OD-111.mp3"},R1=s=>{let t=String(s||"").split("/").pop().replace(/\.mp3$/,"");return jx[t]||""};function zx(s){let t=(Le&&Le.chapters||[]).find(i=>i.n===s.c)||{},e=/\((\d+) of (\d+)\)/.exec(s.t||""),n=e?" ("+L(e[1])+" من "+L(e[2])+")":"";return $==="ar"?(t.ar||t.t||s.t||"")+n:s.t||t.t||""}var a8=s=>String(s||"").replace(/\u06DD[\u0660-\u0669\u06F0-\u06F9]*/g,t=>`<span class="vmk">${t}</span>`);function e6(s,t=!0){let n=_.get("favs",[]).includes(s.id),i=$==="ar"?`${D("source")}: حصن المسلم · أوبن دعاء${s.a?" · تلاوة محمد جمعة":""}`:`${D("source")}: Hisn al-Muslim · OpenDua${s.a?" · recitation by Muhammad Jumah":""}`;return`<div class="card dua hxc" data-id="${s.id}"><div class="hd-t">${zx(s)}</div>
    ${s.i.map((a,r)=>`<div class="ar">${a8(a[0])}</div><div class="en" style="display:${$==="en"?"block":"none"}">${a[2]}</div>${r<s.i.length-1?'<hr style="border:0;border-top:1px solid var(--b)">':""}`).join("")}
    <div class="row" style="margin-top:var(--sp-2)"><span class="src">${i}</span>
    <span>${R1(s.a)?`<span class="muted" style="font-size:12px">${D("repeat")}</span> <select id="dr_${s.id}" style="width:auto;padding:var(--sp-1);display:inline-block">${[1,3,7,33].map(a=>`<option value="${a}">${L(a)}×</option>`).join("")}</select> <span class="muted" style="font-size:12px">${D("speed")}</span> <select id="ds_${s.id}" onchange="window.__dspd(this.value)" style="width:auto;padding:var(--sp-1);display:inline-block">${[.75,1,1.25,1.5,1.75,2].map(a=>`<option value="${a}" ${_.get("dspeed",1)===a?"selected":""}>${L(a)}x</option>`).join("")}</select> <button class="alt sm dplay" data-id="${s.id}" data-url="${R1(s.a)}" onclick="window.__dplay('${s.id}')">▶</button> `:""}<button class="alt sm" onclick="window.__en(this)">${$==="ar"?"الترجمة":"English"}</button> <button class="alt sm" onclick="window.__fav('${s.id}');">${n?"★":"☆"}</button> <button class="alt sm" onclick="window.__share('${s.id}')">⤴</button></span></div>
@@ -2783,7 +2786,7 @@ window.__meAll=function(){
   var i=0,on=true,a=new Audio(),rate=sel?(+sel.value||1):1;
   a.id="meA";a.setAttribute("preload","auto");try{document.body.appendChild(a)}catch(e){}
   function label(txt){if(btn)btn.textContent=txt}
-  function mark(){els.forEach(function(b,k){b.classList.toggle("on",k===i)})}
+  function mark(){els.forEach(function(b,k){b.classList.toggle("on",k===i)});pos()}
   function stop(){on=false;try{a.pause();a.removeAttribute("src")}catch(e){}try{window.__meRate=null}catch(e){}try{var z=document.getElementById("meA");z&&z.parentNode&&z.parentNode.removeChild(z)}catch(e){}els.forEach(function(b){b.classList.remove("on")});label("▶ "+(ar?"تشغيل الكل":"Play all"));window.__meSeq=null}
   function next(){if(!on)return;i++;if(i>=list.length){stop();return}play()}
   function play(){
@@ -2794,9 +2797,35 @@ window.__meAll=function(){
   }
   a.onended=function(){if(on)next()};
   a.onerror=function(){if(on)next()};
+  a.ontimeupdate=function(){
+    try{
+      var d=a.duration;
+      if(isFinite(d)&&d>0&&a.currentTime>=d-0.35&&!a.__adv){a.__adv=1;if(on)next()}
+      if(a.currentTime<1)a.__adv=0;
+    }catch(e){}
+    pos();
+  };
+  function pos(){
+    var pe=document.getElementById("mepos");
+    if(pe)pe.textContent=(i+1)+" / "+list.length;
+  }
   window.__meRate=function(r){try{rate=r;a.playbackRate=r}catch(e){}};
-  window.__meSeq={on:true,stop:stop};
+  window.__meSeq={on:true,stop:stop,step:function(d){
+    if(!on)return;
+    var k=i+d;
+    if(k<0)k=0;
+    if(k>=list.length){stop();return}
+    i=k-1;next();
+  }};
   label("⏹ "+(ar?"إيقاف":"Stop"));
   play();
+};
+window.__meStep=function(d){
+  if(window.__meSeq&&window.__meSeq.step){window.__meSeq.step(d);return}
+  var els=[].slice.call(document.querySelectorAll(".dplay[data-url]")).filter(function(b){return b.getAttribute("data-url")});
+  if(!els.length)return;
+  var cur=els.findIndex(function(b){return b.classList.contains("on")});
+  var k=Math.max(0,Math.min(els.length-1,(cur<0?0:cur)+d));
+  var b=els[k]; if(b){b.setAttribute("data-meauto","1");b.click()}
 };
 window.addEventListener("hashchange",function(){try{window.__meSeq&&window.__meSeq.stop()}catch(e){}});
