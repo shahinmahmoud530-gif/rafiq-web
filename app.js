@@ -1530,7 +1530,7 @@ function __frCompute(I){
     var umar=!hasDesc&&!sib&&h.father&&(h.husband||h.wives);
     if(umar){var rem=__frF(1,1);rem=__frAdd(rem,__frMul(__frAdd(shares.husband||__frZ,shares.wives||__frZ),__frF(-1,1)));give('mother',__frMul(rem,__frF(1,3)));notes.push('العمرية: الأم تأخذ ثلث الباقي بعد فرض الزوج')}
     else if(hasDesc||sib>=2)give('mother',__frF(1,6));else give('mother',__frF(1,3));
-    if(umar)other='وفيها قول آخر: ابن عباس كان يعطي الأم ثلث التركة كلها، وهو قول شاذ.'
+    if(umar)other='وفيها قول آخر لابن عباس رضي الله عنه، والمفتى به قول الجمهور.'
   }
   if(h.gmPaternal+h.gmMaternal)give('grandmothers',__frF(1,6));
   if(h.daughters&&!h.sons)give('daughters',h.daughters===1?__frF(1,2):__frF(2,3));
@@ -1657,7 +1657,8 @@ function FS2(){
       (r.blocked&&r.blocked.length?'<div style="margin-top:8px"><b style="font-size:12px">المحجوبون</b>'+r.blocked.map(function(b){return '<div class="muted" style="font-size:11.5px">'+b+'</div>'}).join('')+'</div>':'')+
       (r.other?'<div style="font-size:12px;color:#8A6A2C;margin-top:8px">'+r.other+'</div>':'')+
       '<div style="font-size:12px;color:#1F7A4D;margin-top:10px">الحساب على قول جمهور الفقهاء</div>'+
-      '<div class="muted" style="font-size:11.5px;margin-top:6px">النتيجة استرشادية وتحتاج مراجعة عالم أو جهة شرعية قبل التوزيع.</div></div>';
+      '<div class="muted" style="font-size:11.5px;margin-top:6px">النتيجة استرشادية وتحتاج مراجعة عالم أو جهة شرعية قبل التوزيع.</div>'+
+      '<div style="font-size:11.5px;margin-top:6px;color:#8A6A2C">الحساب للوارثين المذكورين فقط. لو فيه وارث تاني مش في القائمة (عم، خال، ابن أخ، ابن أخت، أو غيرهم) التوزيع بيتغيّر — راجع عالمًا.</div></div>';
   };
 }
 function RS(){let s=_.get("zakat",{cash:"",gold:"",silver:"",trade:"",debts:"",gp:"",sp:"",basis:"silver",hist:[]}),t=s.hist||[];J().innerHTML=`${at("more")}<h1>${D("zakat")}</h1><div class="card">
@@ -1754,7 +1755,7 @@ async function AD(){
   AD_R();
   let qi=A("#ad_q");qi&&(qi.oninput=()=>{AD_Q=qi.value;AD_R()});
 }
-function DS(){let s="img/icons/sections/",t=[["qsearch",s+"23-search.svg"],["zakat",s+"11-zakat.svg"],["faraid",s+"11-zakat.svg"],["mutash",s+"23-search.svg"],["qaudio",s+"24-downloads.svg"],["prints","img/icons/adhkar/row-adhkar.svg"],["downloads",s+"24-downloads.svg"],["istikhara",s+"03-istikhara.svg"],["settings",""],["about",""]],e=(n,i,a)=>`<div class="card hxc cat" onclick="location.hash='${n}'">${a?`<img class="cic" src="${a}" alt="">`:""}<span class="cl">${i}</span><span class="cx">›</span></div>`;J().innerHTML=`<h1>${D("more")}</h1><div class="card hxc cat" onclick="window.__shareApp()"><span class="cl">${D("share_app")}</span><span class="cx">›</span></div>${t.map(([n,i])=>e("#/"+n,D(n),i)).join("")}`}var Sr={audio:null,books:null};async function Ur(s){if(Sr[s])return Sr[s];let t=s==="audio"?"data/audiolib.json":"data/books.json";try{Sr[s]=await fetch(t).then(e=>e.json())}catch{Sr[s]={items:[]}}return Sr[s]}function O8(s,t){return`<div class="card hxc"><b>${s("قيد الإعداد","In preparation")}</b>
+function DS(){let s="img/icons/sections/",t=[["qsearch",s+"23-search.svg"],["zakat",s+"11-zakat.svg"],["faraid",s+"11-zakat.svg"],["mutash",s+"23-search.svg"],["qaudio",s+"24-downloads.svg"],["prints","img/icons/adhkar/row-adhkar.svg"],["downloads",s+"24-downloads.svg"],["istikhara",s+"03-istikhara.svg"],["settings",""],["about",""]],e=(n,i,a)=>`<div class="card hxc cat" onclick="location.hash='${n}'">${a?`<img class="cic" src="${a}" alt="">`:""}<span class="cl">${i}</span><span class="cx">›</span></div>`;J().innerHTML=`<h1>${D("more")}</h1><div class="card hxc cat" onclick="window.__shareApp()"><span class="cl">${D("share_app")}</span><span class="cx">›</span></div>${t.map(([n,i])=>e("#/"+n,(n==="zakat"?"حاسبة الزكاة والميراث":D(n)),i)).join("")}`}var Sr={audio:null,books:null};async function Ur(s){if(Sr[s])return Sr[s];let t=s==="audio"?"data/audiolib.json":"data/books.json";try{Sr[s]=await fetch(t).then(e=>e.json())}catch{Sr[s]={items:[]}}return Sr[s]}function O8(s,t){return`<div class="card hxc"><b>${s("قيد الإعداد","In preparation")}</b>
    <p class="muted" style="margin-top:6px;line-height:1.9">${t==="audio"?s("المكتبة الصوتية بتتجهّز: محاضرات ودروس بصوت أصحابها ومصادرها المكتوبة، وبتتنزّل عند الطلب بس — مفيش حاجة بتتحمّل لوحدها ولا بتاخد مساحة على الجهاز.","The audio library is being prepared: lectures with their speakers and written sources, downloaded only when you ask. Nothing loads on its own and nothing takes space."):s("المكتبة بتتجهّز: نصوص قصيرة في التربية والسيرة والأخلاق، تُقرأ جوه التطبيق بدون أي تحميل إضافي، وكل نص بمصدره ورخصته.","The library is being prepared: short texts on upbringing, biography and character, read inside the app with no extra download, each with its source and licence.")}</p></div>`}async function PS(){let s=ft;J().innerHTML=`${at("more")}<h1>${s("مكتبة صوتية دعوية","Audio library")}</h1><div id="libbody"><div class="muted">…</div></div>`;let t=await Ur("audio"),e=t&&t.items||[],n=A("#libbody");n&&(n.innerHTML=e.length?e.map(i=>`<div class="card hxc"><b>${i.title||""}</b>
      <div class="muted" style="font-size:12px;margin-top:2px">${[i.speaker,i.duration,i.year].filter(Boolean).join(" · ")}</div>
      ${i.src?`<div class="muted" style="font-size:11px;margin-top:var(--sp-1)">${s("المصدر","Source")}: ${i.src}</div>`:""}
